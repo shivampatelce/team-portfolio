@@ -1,0 +1,225 @@
+{
+  "fullName": "Ayushriba Jadeja",
+  "intro": "A developer enthusiastic about creating scalable and user-friendly applications. Competent in databases, React, Node.js, JavaScript, and Agile development; with excellent teamwork and communication skills.",
+  "githubUrl": "https://github.com/Ayushriba",
+  "technologies": [
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Express",
+    "Python",
+    "HTML",
+    "CSS",
+    "Bootstrap",
+    "MySQL",
+    "MongoDB",
+    "Git",
+    "GitHub",
+    "Android Development",
+    "REST APIs",
+    "JSON"
+  ],
+  "aboutMe": {
+    "mainDescription": "Full Stack Developer skilled in building scalable web and mobile applications with a strong focus on user experience and Agile methodologies.",
+    "descriptions": [
+      "Post-Graduate Certificate in Web Development student at Conestoga College, Kitchener, ON, expected August 2025.",
+      "Experienced in developing web applications using the MERN stack and backend RESTful APIs with Express.",
+      "Familiar with deployment on AWS EC2, S3, and Netlify platforms.",
+      "Hands-on experience with Agile Scrum methodologies and collaboration tools like JIRA.",
+      "Experience in Android app development using Java, covering full mobile development lifecycle."
+    ],
+    "skillExpertise": [
+      { "skill": "Full Stack Development", "percentage": 85 },
+      { "skill": "Frontend Development", "percentage": 80 },
+      { "skill": "Backend Development", "percentage": 75 },
+      { "skill": "Database Management", "percentage": 70 },
+      { "skill": "Cloud Deployment", "percentage": 50 },
+      { "skill": "Mobile Development", "percentage": 50 }
+    ]
+  },
+  "experiences": [
+    {
+      "role": "Full Stack Developer (Capstone Project)",
+      "company": "Conestoga College",
+      "location": "Kitchener, ON, Canada",
+      "period": "Jan 2025 – April 2025",
+      "type": "Academic Project",
+      "description": "Designed RESTful APIs with Express for CRUD operations. Managed Git branches, pull requests, and team workflows. Used Agile development tools like JIRA for sprint planning.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Express",
+        "Git",
+        "JIRA",
+        "REST APIs"
+      ]
+    }
+  ],
+  "skills": {
+    "skillCategories": [
+      {
+        "title": "Languages & Frameworks",
+        "skills": [
+          { "name": "JavaScript", "level": 85 },
+          { "name": "React", "level": 80 },
+          { "name": "Node.js", "level": 75 },
+          { "name": "Python", "level": 95 },
+          { "name": "HTML/CSS", "level": 80 },
+          { "name": "Java (Android)", "level": 60 }
+        ]
+      },
+      {
+        "title": "Database Systems",
+        "skills": [
+          { "name": "MySQL", "level": 70 },
+          { "name": "MongoDB", "level": 80 }
+        ]
+      },
+      {
+        "title": "Version Control & Tools",
+        "skills": [
+          { "name": "Git", "level": 75 },
+          { "name": "GitHub", "level": 75 },
+          { "name": "Visual Studio Code", "level": 80 }
+          
+        ]
+      },
+      {
+        "title": "Deployment & Cloud",
+        "skills": [
+          { "name": "AWS EC2", "level": 60 },
+          { "name": "AWS S3", "level": 60 },
+          { "name": "Netlify", "level": 65 }
+        ]
+      },
+      {
+        "title": "Other",
+        "skills": [
+          { "name": "Agile Scrum", "level": 70 },
+          { "name": "REST APIs", "level": 75 },
+          { "name": "JSON", "level": 70 }
+        ]
+      }
+    ],
+    "technologies": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "Python",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MySQL",
+      "MongoDB",
+      "Git",
+      "GitHub",
+      "Visual Studio Code",
+      "Postman",
+      "JIRA",
+      "AWS EC2",
+      "AWS S3",
+      "Netlify",
+      "Android Development",
+      "Agile Scrum",
+      "REST APIs",
+      "JSON"
+    ]
+  },
+  "certifications": [
+    {
+      "id": "1",
+      "title": "Responsive Web Design",
+      "issuer": "freeCodeCamp",
+      "date": "",
+      "description": "Completed coursework on building responsive and accessible web pages using HTML and CSS.",
+      "skills": [
+        "Responsive Design",
+        "HTML",
+        "CSS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "title": "AWS Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": "In progress",
+      "description": "Currently pursuing foundational AWS Cloud certification focusing on core AWS services and cloud concepts.",
+      "skills": [
+        "AWS Cloud",
+        "Cloud Fundamentals"
+      ],
+      "status": "in progress"
+    }
+  ],
+  "contactInfo": [
+    {
+      "title": "Location",
+      "value": "Waterloo, ON",
+      "action": "View on Maps",
+      "href": "https://maps.google.com/?q=Waterloo,+ON"
+    },
+    {
+      "title": "Email Address",
+      "value": "ayushribajadeja11@email.com",
+      "action": "Send Email",
+      "href": "mailto:ayushribajadeja11@email.com"
+    },
+    {
+      "title": "Phone Number",
+      "value": "(437) 667-0879",
+      "action": "Call Now",
+      "href": "tel:+14376670879"
+    }
+  ],
+  "projects": [
+    {
+      "title": "E-Commerce Website (MERN Stack)",
+      "description": "Created a fully functional shopping website using React and Node.js with Stripe API integration for payments.",
+      "longDescription": "Developed a complete e-commerce application with React frontend and Node.js backend. Integrated Stripe for secure payment processing and optimized page speed and user experience by 30%.",
+      "technologies": ["React", "Node.js", "MongoDB", "Stripe API"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2024",
+      "status": "completed",
+      "category": "Web Application"
+    },
+    {
+      "title": "Smart Health Monitoring System",
+      "description": "Real-time dashboard for health monitoring using sensors and Node.js backend.",
+      "longDescription": "Built a dashboard to monitor health metrics in real-time using sensor data with a Node.js backend and MongoDB Atlas database. Deployed the application on AWS EC2 for reliable cloud access.",
+      "technologies": ["Node.js", "MongoDB", "AWS EC2"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2023",
+      "status": "completed",
+      "category": "IoT / Healthcare"
+    },
+    {
+      "title": "Unisex Perfume Android App",
+      "description": "Developed a mobile app from concept to Google Play Store deployment using Java.",
+      "longDescription": "Designed, developed, and deployed a unisex perfume shopping Android application covering full mobile development lifecycle including UI, functionality, and publishing on Google Play Store.",
+      "technologies": ["Java", "Android"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2022",
+      "status": "completed",
+      "category": "Mobile Application"
+    }
+  ],
+  "socialLinks": [
+    {
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/in/ayushriba-jadeja-5b1224235/"
+    },
+    {
+      "name": "GitHub",
+      "href": "https://github.com/Ayushriba"
+    },
+    {
+      "name": "Email",
+      "href": "mailto:ayushribajadeja11@email.com"
+    }
+  ]
+}

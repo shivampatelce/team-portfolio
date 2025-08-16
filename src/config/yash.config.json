@@ -1,0 +1,140 @@
+{
+  "fullName": "Yashkumar Khokhar",
+  "intro": "I'm a dedicated software tester and web development student with a keen eye for detail and a passion for building quality digital experiences. I bring a strong foundation in manual testing and a growing skill set in web development and cloud services.",
+  "githubUrl": "https://github.com/YashKhokhar",
+  "technologies": [
+    "Manual Testing",
+    "Test Case Design",
+    "Bug Reporting",
+    "Regression Testing",
+    "Azure DevOps",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python"
+  ],
+  "aboutMe": {
+    "mainDescription": "Detail-oriented QA professional and aspiring full-stack developer with practical experience in manual software testing and academic training in web development.",
+    "descriptions": [
+      "Completed Bachelor of Engineering in Information Technology from Kadi University, India.",
+      "Currently pursuing a Postgraduate Certificate in Web Development at Conestoga College, Canada.",
+      "Skilled in writing test cases, identifying defects, and validating functionality using manual testing techniques.",
+      "Familiar with SDLC, STLC, bug lifecycle, and test documentation using tools like Azure DevOps.",
+      "Working knowledge of frontend technologies (HTML, CSS, JavaScript) and Python programming."
+    ],
+    "skillExpertise": [
+      { "skill": "Frontend Development", "percentage": 90 },
+      { "skill": "Backend Development", "percentage": 30 },
+      { "skill": "Manual Testing", "percentage": 85 },
+      { "skill": "Bug Reporting", "percentage": 80 },
+      { "skill": "Cloud Services", "percentage": 30 },
+      { "skill": "Automation Testing", "percentage": 80 }
+    ]
+  },
+  "experiences": [
+    {
+      "role": "Manual Software Tester",
+      "company": "MBT",
+      "location": "Ahmedabad, India",
+      "period": "6 months",
+      "type": "Internship",
+      "description": "Collaborated with QA team to perform functional and regression testing on web-based applications. Designed and executed test cases based on business requirements and reported issues using Azure DevOps. Gained hands-on experience with software development lifecycle and quality assurance processes.",
+      "technologies": [
+        "Manual Testing",
+        "Test Case Design",
+        "Bug Reporting",
+        "Azure DevOps"
+      ]
+    }
+  ],
+  "skills": {
+    "skillCategories": [
+      {
+        "title": "Frontend Development",
+        "skills": [
+          { "name": "HTML", "level": 85 },
+          { "name": "CSS", "level": 80 },
+          { "name": "JavaScript", "level": 70 }
+        ]
+      },
+      {
+        "title": "Backend Development",
+        "skills": [
+          { "name": "Python", "level": 60 }
+        ]
+      },
+      {
+        "title": "Database & Cloud",
+        "skills": [
+          { "name": "Azure DevOps", "level": 70 }
+        ]
+      },
+      {
+        "title": "Tools & Others",
+        "skills": [
+          { "name": "Manual Testing", "level": 85 },
+          { "name": "Bug Tracking", "level": 80 },
+          { "name": "Test Case Writing", "level": 85 }
+        ]
+      }
+    ],
+    "technologies": [
+      "Manual Testing",
+      "Test Case Writing",
+      "Bug Reporting",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python",
+      "Azure DevOps"
+    ]
+  },
+  "certifications": [
+    {
+      "id": "1",
+      "title": "Python for Everybody",
+      "issuer": "Coursera",
+      "date": "February 2022",
+      "description": "Completed an introductory Python programming course covering basics such as variables, loops, and data structures, with hands-on coding exercises.",
+      "skills": [
+        "Python Programming"
+      ],
+      "status": "active"
+    }
+  ],
+  "contactInfo": [
+    {
+      "title": "Location",
+      "value": "15 Tamvale Cres",
+      "action": "View on Maps",
+      "href": "https://maps.google.com"
+    },
+    {
+      "title": "Email Address",
+      "value": "yashkhokhar2001@gmail.com",
+      "action": "Send Email",
+      "href": "mailto:yashkhokhar2001@gmail.com"
+    },
+    {
+      "title": "Phone Number",
+      "value": "+1 (437) 955-9624",
+      "action": "Call Now",
+      "href": "tel:+14379559624"
+    }
+  ],
+  "projects": [],
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "href": "https://github.com/YashKhokhar"
+    },
+    {
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/in/yash-khokhar-798962227/"
+    },
+    {
+      "name": "Email",
+      "href": "mailto:yashkhokhar2001@gmail.com"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "fullName": "Shivam Patel",
+  "intro": "I'm a passionate full-stack developer and tech enthusiast with a strong foundation in web and cloud technologies. I love building scalable, user-friendly applications and exploring modern tools that make development efficient and enjoyable.",
+  "githubUrl": "https://github.com/shivampatelce",
+  "technologies": [
+    "Angular",
+    "React",
+    "Node.js",
+    "Spring Boot",
+    "Java",
+    "Python",
+    "AWS"
+  ],
+  "aboutMe": {
+    "mainDescription": "Dynamic Web-Based Application Developer with over 3 years of experience in designing and implementing high-performance applications that prioritize user satisfaction and reliability.",
+    "descriptions": [
+      "Currently a student at Conestoga College, Canada, studying Software Engineering.",
+      "Experienced in building modern web applications using React, Angular, Node.js, and Spring Boot.",
+      "AWS Certified (Developer & Solutions Architect – Associate), with hands-on experience deploying applications using Docker, AWS EC2, S3, Lambda, and more.",
+      "Passionate about secure authentication and authorization using Keycloak, OAuth2, and JWT.",
+      "Strong background in state management using Redux (React) and RxJS (Angular)."
+    ],
+    "skillExpertise": [
+      { "skill": "Full Stack Development", "percentage": 98 },
+      { "skill": "Frontend Development", "percentage": 95 },
+      { "skill": "Backend Development", "percentage": 90 },
+      { "skill": "Database Design", "percentage": 85 },
+      { "skill": "DevOps & Deployment", "percentage": 70 },
+      { "skill": "Mobile Development", "percentage": 20 }
+    ]
+  },
+  "experiences": [
+    {
+      "role": "Full Stack Developer",
+      "company": "Icliq Solutions",
+      "location": "Gujarat, IN",
+      "period": "June 2022 - May 2024",
+      "type": "Full-time",
+      "description": "Designed and developed scalable, high-performance web applications used by over 100,000 users. Spearheaded the implementation of a microservices architecture using Spring Boot and Docker, enhancing system modularity and deployment efficiency. Led a cross-functional team of junior developers, providing mentorship, code reviews, and training on best practices. Collaborated with product teams to deliver features in agile sprints with a strong focus on clean architecture and cloud readiness.",
+      "technologies": [
+        "Angular",
+        "React",
+        "Spring Boot",
+        "Node.js",
+        "TypeScript",
+        "AWS (EC2, S3, Lambda)",
+        "Docker",
+        "MySQL",
+        "PostgreSQL",
+        "Jenkins",
+        "REST APIs",
+        "Git"
+      ]
+    },
+    {
+      "role": "Full Stack Developer Intern",
+      "company": "Icliq Solutions",
+      "location": "Gujarat, IN",
+      "period": "Feb 2021 - June 2022",
+      "type": "Internship",
+      "description": "Contributed to front-end and back-end development for internal and client-facing projects under the guidance of senior developers. Gained hands-on experience with modern web technologies and agile workflows. Supported bug fixing, UI enhancements, and testing efforts across various ongoing projects.",
+      "technologies": [
+        "Angular",
+        "React",
+        "Spring Boot",
+        "Node.js",
+        "TypeScript"
+      ]
+    }
+  ],
+  "skills": {
+    "skillCategories": [
+      {
+        "title": "Frontend Development",
+        "skills": [
+          { "name": "Angular", "level": 97 },
+          { "name": "React", "level": 95 },
+          { "name": "TypeScript", "level": 85 },
+          { "name": "JavaScript", "level": 95 },
+          { "name": "HTML/CSS", "level": 90 },
+          { "name": "Tailwind CSS", "level": 85 },
+          { "name": "Next.js", "level": 80 }
+        ]
+      },
+      {
+        "title": "Backend Development",
+        "skills": [
+          { "name": "Spring Boot", "level": 97 },
+          { "name": "Node.js", "level": 90 },
+          { "name": "Python", "level": 80 },
+          { "name": "Express.js", "level": 85 },
+          { "name": "REST APIs", "level": 90 },
+          { "name": "GraphQL", "level": 75 },
+          { "name": "Microservices", "level": 70 }
+        ]
+      },
+      {
+        "title": "Database & Cloud",
+        "skills": [
+          { "name": "PostgreSQL", "level": 85 },
+          { "name": "MongoDB", "level": 80 },
+          { "name": "AWS", "level": 75 },
+          { "name": "Docker", "level": 80 },
+          { "name": "Firebase", "level": 75 }
+        ]
+      },
+      {
+        "title": "Tools & Others",
+        "skills": [
+          { "name": "Git", "level": 95 },
+          { "name": "Linux", "level": 80 },
+          { "name": "Figma", "level": 75 },
+          { "name": "Jest", "level": 80 },
+          { "name": "Webpack", "level": 70 },
+          { "name": "CI/CD", "level": 75 }
+        ]
+      }
+    ],
+    "technologies": [
+      "Angular",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "JavaScript",
+      "AWS",
+      "PostgreSQL",
+      "MongoDB",
+      "Docker",
+      "Git",
+      "Next.js",
+      "Express.js",
+      "Tailwind CSS",
+      "GraphQL",
+      "REST APIs",
+      "Linux",
+      "Redis",
+      "Jest",
+      "Figma",
+      "Firebase",
+      "Microservices",
+      "CI/CD",
+      "Webpack",
+      "HTML/CSS"
+    ]
+  },
+  "certifications": [
+    {
+      "id": "1",
+      "title": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": "March 2024",
+      "description": "Validated foundational understanding of AWS Cloud concepts, core services, billing, pricing, and support models. Demonstrated knowledge of cloud economics and AWS's value proposition.",
+      "skills": [
+        "Cloud Fundamentals",
+        "AWS Services",
+        "Cloud Economics",
+        "Security and Compliance"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "title": "AWS Certified Developer – Associate",
+      "issuer": "Amazon Web Services",
+      "date": "March 2024",
+      "description": "Demonstrated proficiency in developing and deploying secure, cloud-based applications using AWS services. Focused on best practices for serverless architecture, monitoring, and CI/CD workflows.",
+      "skills": [
+        "AWS SDK",
+        "Serverless Applications",
+        "CI/CD",
+        "Cloud Development",
+        "IAM"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "title": "AWS Certified Solutions Architect – Associate",
+      "issuer": "Amazon Web Services",
+      "date": "March 2024",
+      "description": "Proven ability to design resilient, high-performing, and cost-optimized architectures on AWS. Focused on best practices for infrastructure design, security, and operational excellence.",
+      "skills": [
+        "Solution Architecture",
+        "High Availability",
+        "AWS Security",
+        "Cost Optimization",
+        "Cloud Infrastructure"
+      ],
+      "status": "active"
+    }
+  ],
+  "contactInfo": [
+    {
+      "title": "Location",
+      "value": "219, Britton Place, Kitchener, Ontario, Canada, N2C2T3",
+      "action": "View on Maps",
+      "href": "https://maps.app.goo.gl/FJ2UfDjfxAumuozk9"
+    },
+    {
+      "title": "Email Address",
+      "value": "shivampatelce@gmail.com",
+      "action": "Send Email",
+      "href": "mailto:shivampatelce@gmail.com"
+    },
+    {
+      "title": "Phone Number",
+      "value": "+1 (514) 574-6701",
+      "action": "Call Now",
+      "href": "tel:+15145746701"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Huma",
+      "description": "Scalable patient data management system with advanced visualization tools",
+      "longDescription": "Contributed over 1.5 years to the development of Huma, a robust web application used to manage and visualize patient data across doctors and organizations. Collaborated with a team of 20+ developers to deliver scalable and maintainable features. Implemented NgRx-based state management, reusable UI components, and comprehensive unit testing to ensure high code quality.",
+      "technologies": ["Angular", "NgRx", "Python", "Jasmine", "Karma"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2021 – 2023",
+      "status": "completed",
+      "category": "Healthcare Web Application"
+    },
+    {
+      "title": "Remissary",
+      "description": "Modern React app for commercial real estate finance workflow optimization",
+      "longDescription": "Remissary is a modern web application built to streamline commercial real estate finance workflows. Redesigned the UI and migrated the codebase from class-based to functional components with Hooks. Refactored architecture using Redux for scalable state management and developed reusable UI components for consistency and maintainability.",
+      "technologies": ["React", "Redux", "Node.js", "JavaScript"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2023",
+      "status": "completed",
+      "category": "Finance Web Application"
+    },
+    {
+      "title": "Easy HR",
+      "description": "Comprehensive HR platform with secure login, attendance tracking, and cloud deployment",
+      "longDescription": "Easy HR is a full-featured HR management platform designed for enterprise needs. Built using Java 8 and Spring Boot with Angular on the frontend. Implemented secure JWT authentication, employee login tracking, and CI/CD pipelines on AWS (EC2, CloudFront). Integrated Google Calendar and used NgRx for state management.",
+      "technologies": [
+        "Java 8",
+        "Spring Boot 3",
+        "Angular",
+        "NgRx",
+        "AWS",
+        "JWT",
+        "Google Calendar"
+      ],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2024",
+      "status": "completed",
+      "category": "Enterprise Web Application"
+    }
+  ],
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "href": "https://github.com/shivampatelce"
+    },
+    {
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/in/shivam-patel-97a3b3243/"
+    },
+    {
+      "name": "Email",
+      "href": "mailto:shivampatelce@gmail.com"
+    }
+  ]
+}

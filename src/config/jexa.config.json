@@ -1,0 +1,165 @@
+{
+  "fullName": "Jexa Patel",
+  "intro": "I'm a highly motivated developer with hands-on experience in web development, data science, and operational support. I enjoy building user-focused digital solutions and exploring new technologies across multiple domains.",
+  "githubUrl": "https://github.com/Jexa-Patel",
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React.js",
+    "Python",
+    "Flask",
+    "SQL",
+    "Machine Learning"
+  ],
+  "aboutMe": {
+    "mainDescription": "Energetic and results-driven Web Developer with a background in Computer Engineering and practical exposure to front-end, data analysis, and client support.",
+    "descriptions": [
+      "Currently studying Web Development at Conestoga College, Canada.",
+      "Completed internships in web development (HTML/CSS/React.js) and data science (Python, ML models).",
+      "Experience supporting global clients like WH-SMITH and Primark during full-time role at PMC Retail.",
+      "Strong in building interactive UIs and solving problems using real-world data.",
+      "Fluent in English, Hindi, and Gujarati, with excellent cross-functional collaboration skills."
+    ],
+    "skillExpertise": [
+      { "skill": "Frontend Development", "percentage": 85 },
+      { "skill": "Data Analysis & ML", "percentage": 80 },
+      { "skill": "Operational Support", "percentage": 90 },
+      { "skill": "Project Collaboration", "percentage": 75 },
+      { "skill": "Problem Solving", "percentage": 85 }
+    ]
+  },
+  "skills": {
+    "skillCategories": [
+      {
+        "title": "Frontend Development",
+        "skills": [
+          { "name": "HTML", "level": 90 },
+          { "name": "CSS", "level": 85 },
+          { "name": "JavaScript", "level": 80 },
+          { "name": "React.js", "level": 75 }
+        ]
+      },
+      {
+        "title": "Backend & Data",
+        "skills": [
+          { "name": "Python", "level": 85 },
+          { "name": "Flask", "level": 70 },
+          { "name": "SQL", "level": 80 },
+          { "name": "Machine Learning", "level": 80 }
+        ]
+      },
+      {
+        "title": "Operations & Tools",
+        "skills": [
+          { "name": "Salesforce", "level": 75 },
+          { "name": "Ticket Management", "level": 85 },
+          { "name": "Microsoft 365", "level": 80 },
+          { "name": "Project Management", "level": 75 }
+        ]
+      }
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React.js",
+      "Python",
+      "Flask",
+      "SQL",
+      "Machine Learning",
+      "Salesforce",
+      "Microsoft 365",
+      "Data Analysis"
+    ]
+  },
+  "certifications": [],
+  "contactInfo": [
+    {
+      "title": "Location",
+      "value": "Kitchener, Ontario, Canada",
+      "action": "View on Maps",
+      "href": "https://maps.google.com"
+    },
+    {
+      "title": "Email Address",
+      "value": "jexa2002247@gmail.com",
+      "action": "Send Email",
+      "href": "mailto:jexa2002247@gmail.com"
+    },
+    {
+      "title": "Phone Number",
+      "value": "+1 2268990498",
+      "action": "Call Now",
+      "href": "tel:+12268990498"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Content Cub",
+      "description": "Hackathon-winning content hub platform for creators.",
+      "longDescription": "Developed during MLH Hackathon for Creators. Enables creators to publish and manage work easily with intuitive features.",
+      "technologies": ["React.js", "CSS", "Firebase"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2023",
+      "status": "completed",
+      "category": "Hackathon Project"
+    },
+    {
+      "title": "Wish a Valentine",
+      "description": "MLH Hackathon app for personalized Valentine wishes.",
+      "longDescription": "Created a fun and engaging web app where users could generate and share custom valentine messages. Built with creativity and user experience in mind.",
+      "technologies": ["HTML", "JavaScript", "CSS"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2023",
+      "status": "completed",
+      "category": "Hackathon Project"
+    },
+    {
+      "title": "Live Green",
+      "description": "Web app promoting green habits, built at Hack SVIT 2022.",
+      "longDescription": "Encourages users to track and reduce their carbon footprint through smart suggestions and analytics.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2022",
+      "status": "completed",
+      "category": "Hackathon Project"
+    },
+    {
+      "title": "Gym Website",
+      "description": "Interactive gym platform built during Dot Slash 5.0.",
+      "longDescription": "Provided a clean UI for viewing trainers, schedules, and booking sessions. Helped new members explore services virtually.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "liveUrl": "",
+      "githubUrl": "",
+      "date": "2022",
+      "status": "completed",
+      "category": "Hackathon Project"
+    }
+  ],
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "href": "https://github.com/Jexa-Patel"
+    },
+    {
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/in/jexa-patel-2953b01b0/"
+    },
+    {
+      "name": "Devpost",
+      "href": "https://devpost.com/jexa2002247"
+    },
+    {
+      "name": "Devfolio",
+      "href": "https://devfolio.co/@Jexa"
+    },
+    {
+      "name": "Email",
+      "href": "mailto:jexa2002247@gmail.com"
+    }
+ ]
+}
